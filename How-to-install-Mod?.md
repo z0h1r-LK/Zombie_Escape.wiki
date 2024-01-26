@@ -1,5 +1,4 @@
-
-# How to install Mod?
+If you have difficulties understanding or installing, join our [Discord Community](https://discord.gg/fDRPN3EpqZ)
 
 ## Requirements :
 
@@ -13,24 +12,24 @@
 
 ## Instruction :
 
- 1. **AMX Mod X :**<br />
+ ### 1. **AMX Mod X :**
 Download the `Base Package` and `Counter-Strike` package for the system you want to install on the mod. Unzip the file `amxmodx-1.10.0-git5467-base` and `amxmodx-1.10.0-git5467-cstrike`then merge *cstrike* with *base* and copy `addons` and put it in `{HLDS_DIR}/cstrike/`.
 
-2.  **ReAPI Module :**<br />
+### 2.  **ReAPI Module :**
 After downloaded `reapi-bin.zip` and decompressing it, you will find two files here `addons/amxmodx/modules/`, they are: `reapi_amxx.dll` and `reapi_module.so`
 The file is in `.dll` format for Windows and `.so` for Linux.
 Copy a file compatible with your system and place it in this path : `{HLDS_DIR/cstrike/addons/amxmodx/modules/}`.
 
-3. **ReGameDLL_CS :**<br />
+### 3. **ReGameDLL_CS :**
 decompressing `regamedll-bin` and open the # folder. You will find two folders: `win32` and `linux32` that indicate the systems. The matter is clear. You will find in them, copy it, and place it in the place where it is located `hlds_run`.
 
-4. **ReHLDS :**<br />
+### 4. **ReHLDS :
 First you need to install fresh **HLDS** via **SteamCMD** if you buy gameserver and don't have VPS so easy just delete the old server and install new one simply re-install your server from game panel. If you have VPS i don't need to tell you how as you for sure know.  
 Second download **Re-HLDS**. Ok after downloading it just Un-ZIP the file and then open bin folder then you will find two folders linux32 and win32.  
 If your operating system is windows, Copy all files and folders that in win32 folder to the hlds we installed, Paste files where hlds.exe exist.  
 If your operating system is linux, Copy all files and folders that in linux32 folder to the hlds we installed, Paste files where hlds_run exist.
 
-5. **MetaMod-R :**<br />
+### 5. **MetaMod-R :**
 This is the installation of the metamod that you know but this is another version. Simply Download Latest version of it from [Here](https://github.com/Bots-United/metamod-p/releases). Make sure to choose the right Operating system. And same as any Metamod installation quickly i'll take linux as example:    
 After you downloaded **MetaMod**, you will Un-RAR it and then open the folder, you will find file named **metamod_mm_i368.so** or **metamod_mm.dll** and *config.ini*, OK now go to your server and go to *cstrike* and then create new folder name addons then open this folder and create new folder name it metamod and put here **configs.ini** and create new folder name it dlls in metamod and paste in it the metamod we downloaded. Don't forget to make **.ini** file in metamod folder and name it plugins.ini.
 Ok now there is one thing left: Just back to cstrike folder and find liblist.gam and open it and delete this line:
@@ -40,7 +39,8 @@ Ok now there is one thing left: Just back to cstrike folder and find liblist.gam
 | Windows | `gamedll "dlls/mp.dll"` | `gamedll "addons\metamod\metamod_mm.dll"` |
 | Linux | `gamedll_linux "dlls/cs.so"` | `gamedll_linux "addons\metamod\metamod_mm_i386.so"` |
 
-6. **Our Mod :**<br />
+### 6. **Our Mod :**
 Now, copy files [**Zombie Escape Mod**](https://github.com/z0h1r-LK/Zombie_Escape/releases/latest) `addons`, `models`, `sound`, `sprites` and put them in `{HLDS_DIR}/cstrike`.
 
 **Tutorial video coming soon ...** :smile:
+
