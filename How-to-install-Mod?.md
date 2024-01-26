@@ -23,7 +23,7 @@ Copy a file compatible with your system and place it in this path : `{HLDS_DIR/c
 ### 3. **ReGameDLL_CS :**
 decompressing `regamedll-bin` and open the # folder. You will find two folders: `win32` and `linux32` that indicate the systems. The matter is clear. You will find in them, copy it, and place it in the place where it is located `hlds_run`.
 
-### 4. **ReHLDS :
+### 4. **ReHLDS :**
 First you need to install fresh **HLDS** via **SteamCMD** if you buy gameserver and don't have VPS so easy just delete the old server and install new one simply re-install your server from game panel. If you have VPS i don't need to tell you how as you for sure know.  
 Second download **Re-HLDS**. Ok after downloading it just Un-ZIP the file and then open bin folder then you will find two folders linux32 and win32.  
 If your operating system is windows, Copy all files and folders that in win32 folder to the hlds we installed, Paste files where hlds.exe exist.  
