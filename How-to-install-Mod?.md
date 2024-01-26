@@ -42,5 +42,10 @@ Ok now there is one thing left: Just back to cstrike folder and find liblist.gam
 ### 6. **Our Mod :**
 Now, copy files [**Zombie Escape Mod**](https://github.com/z0h1r-LK/Zombie_Escape/releases/latest) `addons`, `models`, `sound`, `sprites` and put them in `{HLDS_DIR}/cstrike`.
 
-**Tutorial video coming soon ...** :smile:
+The same way to install a Mod on **Server**, the same way if you want to install a Mod on a game.
+**CS Steam** Tested ✔️
+**GSClient** Tested ✔️
+**CS WaRzOnE** Not working ❌
+
+**Tutorial video coming soon ...** 😄
 
