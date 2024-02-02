@@ -36,8 +36,10 @@ Ok now there is one thing left: Just back to cstrike folder and find liblist.gam
 
 | OS | Current Value in liblist.gam | Change it to |
 | -- | -- | -- |
-| Windows | `gamedll "dlls/mp.dll"` | `gamedll "addons\metamod\metamod_mm.dll"` |
-| Linux | `gamedll_linux "dlls/cs.so"` | `gamedll_linux "addons\metamod\metamod_mm_i386.so"` |
+| Windows | `gamedll "dlls/mp.dll"` | `gamedll "addons/metamod/metamod.dll"` |
+| Linux | `gamedll_linux "dlls/cs.so"` | `gamedll_linux "addons/metamod/metamod_i386.so"` |
+
+then Save changes
 
 ### 6. **Our Mod :**
 Now, copy files [**Zombie Escape Mod**](https://github.com/z0h1r-LK/Zombie_Escape/releases/latest) : `addons`, `models`, `sound`, `sprites` and put them in `{HLDS_DIR}/cstrike`.
