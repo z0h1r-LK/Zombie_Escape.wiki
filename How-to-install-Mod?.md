@@ -52,6 +52,8 @@ The same way to install a Mod on **Server**, the same way if you want to install
 | **NextClient** | ⚠️ |
 | **CS Original** | ❌ |
 | **CS WaRzOnE** | ❌ |
+| **CS Fenix** | ❌ |
+| **Old CS** | ❌ |
 
 **Tutorial video coming soon ...** 😄
 
