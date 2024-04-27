@@ -5,14 +5,14 @@ If you have difficulties understanding or installing, join our [Discord Communit
 | | Version |
 |-|-|
 | **AMX Mod X** | [1.10.0.5467 or Latest](https://www.amxmodx.org/downloads-new.php?branch=master) |
-| **ReAPI Module** | [5.22.0.254](https://github.com/s1lentq/reapi/releases/tag/5.22.0.254) or [Latest](https://github.com/s1lentq/reapi/releases/latest) |
-| **ReGameDLL_CS** | [5.22.0.593](https://github.com/s1lentq/ReGameDLL_CS/releases/tag/5.22.0.593) or [Latest](https://github.com/s1lentq/ReGameDLL_CS/releases/latest) |
+| **ReAPI Module** | [5.24.0.300](https://github.com/s1lentq/reapi/releases/tag/5.24.0.300) or [Latest](https://github.com/s1lentq/reapi/releases/latest) |
+| **ReGameDLL_CS** | [5.26.0.668](https://github.com/s1lentq/ReGameDLL_CS/releases/tag/5.26.0.668) or [Latest](https://github.com/s1lentq/ReGameDLL_CS/releases/latest) |
 | **ReHLDS** | [3.13.0.788](https://github.com/dreamstalker/rehlds/releases/tag/3.13.0.788) or [Latest](https://github.com/dreamstalker/rehlds/releases/latest) |
-| **MetaMod-R** | [1.3.0.131](https://github.com/theAsmodai/metamod-r/releases/tag/1.3.0.131) or [Latest](https://github.com/theAsmodai/metamod-r/releases) |
+| **MetaMod-R** | [1.3.0.138](https://github.com/theAsmodai/metamod-r/releases/tag/1.3.0.138) or [Latest](https://github.com/theAsmodai/metamod-r/releases) |
 
 ## Instruction :
 
- ### 1. **AMX Mod X :**
+### 1. **AMX Mod X :**
 Download the `Base Package` and `Counter-Strike` package for the system you want to install on the mod. Unzip the file `amxmodx-1.10.0-git5467-base` and `amxmodx-1.10.0-git5467-cstrike`then merge *cstrike* with *base* and copy `addons` and put it in `{HLDS_DIR}/cstrike/`.
 
 ### 2.  **ReAPI Module :**
