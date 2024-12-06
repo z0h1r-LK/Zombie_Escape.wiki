@@ -45,7 +45,7 @@ then Save changes
 ### 6. **Our Mod :**
 Now, copy files [**Zombie Escape Mod**](https://github.com/z0h1r-LK/Zombie_Escape/releases/latest) : `addons`, `models`, `sound`, `sprites` and put them in `{HLDS_DIR}/cstrike`.
 
-The same way to install a Mod on **Server**, the same way if you want to install a Mod on a game. Only step [Install ReHLDS](https://github.com/z0h1r-LK/Zombie_Escape/wiki/How-to-install-Mod%3F/_edit#4-rehlds-) is different
+The same way to install a Mod on **Server**, the same way if you want to install a Mod on a game. Only step [Install ReHLDS](https://github.com/z0h1r-LK/Zombie_Escape/wiki/How-to-install-Mod%3F#4-rehlds-) is different
 | Game | Work? |
 | -- | -- |
 | **CS Steam** | ✔️ |
