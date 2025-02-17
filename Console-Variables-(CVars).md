@@ -141,4 +141,4 @@ Make armor act as a shield against Infection, It protects humans from zombie att
 * `2` = Disabled.
 *** 
 
-### Rest of CVars coming... 😊🙃
+* Rest of CVars coming... 😊🙃
