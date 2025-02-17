@@ -102,7 +102,7 @@ Human HP amount.
 * Max: `2147483647`
 ***
 `ze_human_armor` :  
-Human Armor (Shield).
+Human Armor amount (Shield).
 * `0` = Disabled.
 * Min: `1`
 * Max: `2147483647`
@@ -130,7 +130,7 @@ Dynamic max speed, Speed will change when the player switches weapons. This mean
 
 `ze_human_weapon_strip` :  
 Remove all weapons from Humans (Keep Knife Only).  
-* Default: 1
+* Default: `1`
 * `0` = Keep the Weapons.
 * `1` = Strip the weapons.
 ***
