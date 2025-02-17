@@ -85,7 +85,7 @@ Prevent a specific team from using Tank entities such as [`func_tank, func_tankm
 * `3` = Block everybody.
 ***
 `ze_check_update` :
-Checks from available update for the Mod from our server ([Forum](https://escapers-zone.net))
+Checks from available update for the Mod from our server ([Forum](https://escapers-zone.net))  
 **Attention:** This maybe freeze your server for 15s when startup or change the map, If FPS your server's weak, Required high FPS!
 * Default: `0`
 * `0` = Disabled.
@@ -141,4 +141,4 @@ Make armor act as a shield against Infection, It protects humans from zombie att
 * `2` = Disabled.
 *** 
 
-* Rest of CVars coming... 😊🙃
+* **Rest of CVars coming...** 😊🙃
