@@ -126,7 +126,7 @@ Dynamic max speed, Speed will change when the player switches weapons. This mean
 * `>0.0` = Dynamic speed.
 ***
 
-## Class: Human (Options) :  
+## 💠 Class: Human (Options) :  
 
 `ze_human_weapon_strip` :  
 Remove all weapons from Humans (Keep Knife Only).  
